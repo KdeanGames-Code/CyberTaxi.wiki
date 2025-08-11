@@ -1,5 +1,5 @@
 # Welcome to the CyberTaxi Wiki! 🚕✨
-
+![9d699169-4802-4cee-bcac-bf6f046aa5af](https://github.com/user-attachments/assets/4367b696-4e35-48af-b4d4-09d4769fd623)
 **Version:** 0.2.6  
 **Last Updated:** August 10, 2025  
 **Owner:** Kevin-Dean  
@@ -28,4 +28,4 @@ Dive into the neon-lit world of *CyberTaxi*, a strategy/simulation game where yo
 
 ## Footer
 © 2025 CyberTaxi Team. All rights reserved. Powered by neon dreams and Grok AI.
-![9d699169-4802-4cee-bcac-bf6f046aa5af](https://github.com/user-attachments/assets/4367b696-4e35-48af-b4d4-09d4769fd623)
+
